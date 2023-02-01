@@ -43,9 +43,9 @@
 
 # 프로그래머스
 * [42746](https://school.programmers.co.kr/learn/courses/30/lessons/42746) [가장 큰 수]()                                                                                                                   
-* [42747](https://school.programmers.co.kr/learn/courses/30/lessons/42747) [H-Index]()                                  
-* [42748](https://school.programmers.co.kr/learn/courses/30/lessons/42748) [K번째 수]()                                                                                                                         
-* [43238](https://school.programmers.co.kr/learn/courses/30/lessons/43238) [입국심사]()                                                                                                                                                                                                                                                                                                                       
+* [42747](https://school.programmers.co.kr/learn/courses/30/lessons/42747) [H-Index](https://github.com/Hell-O-Algorithm/Algorithm-Wiki/blob/main/Programmers/Ryeongee/HIndex.java)                                  
+* [42748](https://school.programmers.co.kr/learn/courses/30/lessons/42748) [K번째 수](https://github.com/Hell-O-Algorithm/Algorithm-Wiki/blob/main/Programmers/Ryeongee/K%EB%B2%88%EC%A7%B8%EC%88%98.java)                                                                                                                         
+* [43238](https://school.programmers.co.kr/learn/courses/30/lessons/43238) [입국심사](https://github.com/Hell-O-Algorithm/Algorithm-Wiki/blob/main/Programmers/Ryeongee/Programmers43238.py)                                                                                                                                                                                                                                                                                                                       
                                                                                                                                  
                                                                                                                                      
                                                                                                                                                                                                                  
