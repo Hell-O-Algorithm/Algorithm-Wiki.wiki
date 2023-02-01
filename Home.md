@@ -1,4 +1,4 @@
-# 백준> 
+# 백준
 * [1012](https://www.acmicpc.net/problem/1012) [유기농 배추]()
 * [1026](https://www.acmicpc.net/problem/1026) [보물]()
 * [1072](https://www.acmicpc.net/problem/1072) [게임]()  
