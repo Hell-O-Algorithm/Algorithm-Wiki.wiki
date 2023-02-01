@@ -1,2 +1,2 @@
 Welcome to the Algorithm-Wiki wiki!
-지뢰찾기 www.naver.com
+[1026](https://www.acmicpc.net/problem/1026)
