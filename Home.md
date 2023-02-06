@@ -2,7 +2,7 @@
 * [1012](https://www.acmicpc.net/problem/1012) [유기농 배추](https://github.com/Hell-O-Algorithm/Algorithm-Wiki/blob/main/Baekjoon/Yujin/src/study/week3/bfs/Number1012.java)
 * [1026](https://www.acmicpc.net/problem/1026) [보물](https://github.com/Hell-O-Algorithm/Algorithm-Wiki/blob/main/Baekjoon/Yujin/src/study/week1/Treasure.java)
 * [1072](https://www.acmicpc.net/problem/1072) [게임]  
-* [1213](https://www.acmicpc.net/problem/1213) [팰린드롬 만들기]
+* [1213](https://www.acmicpc.net/problem/1213) [팰린드롬 만들기](https://github.com/Hell-O-Algorithm/Algorithm-Wiki/blob/main/Baekjoon/Yujin/src/study/week5/greedy/Number1213.java)
 * [1253](https://www.acmicpc.net/problem/1253) [좋다]
 * [1260](https://www.acmicpc.net/problem/1260) [DFS와 BFS](https://github.com/Hell-O-Algorithm/Algorithm-Wiki/blob/main/Baekjoon/Ryeongee/Boj1260.java)
 * [1388](https://www.acmicpc.net/problem/1388) [바닥 장식]
@@ -27,7 +27,7 @@
 * [4963](https://www.acmicpc.net/problem/4963) [섬의 개수]
 * [5545](https://www.acmicpc.net/problem/5545) [최고의 피자]
 * [10816](https://www.acmicpc.net/problem/10816) [숫자 카드 2]
-* [11000](https://www.acmicpc.net/problem/11000) [강의실 배정]
+* [11000](https://www.acmicpc.net/problem/11000) [강의실 배정](https://github.com/Hell-O-Algorithm/Algorithm-Wiki/blob/main/Baekjoon/Yujin/src/study/week5/greedy/Number11000.java)
 * [11047](https://www.acmicpc.net/problem/11047) [동전 0]
 * [11399](https://www.acmicpc.net/problem/11399) [ATM]
 * [11650](https://www.acmicpc.net/problem/11650) [좌표 정렬하기]                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                
