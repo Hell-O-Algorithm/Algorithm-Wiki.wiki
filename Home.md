@@ -13,6 +13,7 @@
 * [1926](https://www.acmicpc.net/problem/1926) [그림]                                                                                                                                                       
 * [2023](https://www.acmicpc.net/problem/2023) [신기한 소수]                                                                                                                               
 * [2178](https://www.acmicpc.net/problem/2178) [미로 탐색]
+* [2217](https://www.acmicpc.net/problem/2217) [로프](https://github.com/Hell-O-Algorithm/Algorithm-Wiki/blob/main/Baekjoon/Ryeongee/BOJ2217.java)
 * [2343](https://www.acmicpc.net/problem/2343) [기타 레슨](https://github.com/Hell-O-Algorithm/Algorithm-Wiki/blob/main/Baekjoon/Ryeongee/BOJ2343.java)
 * [2417](https://www.acmicpc.net/problem/2417) [정수 제곱근]
 * [2470](https://www.acmicpc.net/problem/2470) [두 용액]
@@ -32,11 +33,13 @@
 * [11725](https://www.acmicpc.net/problem/11725) [트리의 부모 찾기]
 * [11931](https://www.acmicpc.net/problem/11931) [수 정렬하기 4]                                                                                                                                                                                                              
 * [13023](https://www.acmicpc.net/problem/13023) [ABCDE]
+* [14916](https://www.acmicpc.net/problem/14916) [거스름돈](https://github.com/Hell-O-Algorithm/Algorithm-Wiki/blob/main/Baekjoon/Ryeongee/BOJ14916.java)
 * [15688](https://www.acmicpc.net/problem/15688) [수 정렬하기 5]
 * [16173](https://www.acmicpc.net/problem/16173) [점프왕 쩰리 (Small)]
 * [16953](https://www.acmicpc.net/problem/16953) [A → B](https://github.com/Hell-O-Algorithm/Algorithm-Wiki/blob/main/Baekjoon/Ryeongee/BOJ16953.java)                                                                                                                                    
 * [18352](https://www.acmicpc.net/problem/18352) [특정 거리의 도시 찾기]                                                                                                                                                                                   
 * [19637](https://www.acmicpc.net/problem/19637) [IF문 좀 대신 써줘]
+* [20300](https://www.acmicpc.net/problem/20300) [서강근육맨](https://github.com/Hell-O-Algorithm/Algorithm-Wiki/blob/main/Baekjoon/Ryeongee/BOJ20300.java)
 * [24479](https://www.acmicpc.net/problem/24479) [알고리즘 수업 - 깊이 우선 탐색 1]                                                                                                                                                                                                  
 * [26169](https://www.acmicpc.net/problem/26169) [세 번 이내에 사과를 먹자]                                                                                                                                        
    
