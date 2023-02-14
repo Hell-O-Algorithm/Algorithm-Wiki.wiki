@@ -11,7 +11,8 @@
 * [1654](https://www.acmicpc.net/problem/1654) [랜선 자르기]
 * [1715](https://www.acmicpc.net/problem/1715) [카드정렬하기]
 * [1920](https://www.acmicpc.net/problem/1920) [수 찾기](https://github.com/Hell-O-Algorithm/Algorithm-Wiki/blob/main/Baekjoon/Ryeongee/Boj1920.java)
-* [1926](https://www.acmicpc.net/problem/1926) [그림](https://github.com/Hell-O-Algorithm/Algorithm-Wiki/blob/main/Baekjoon/Yujin/src/study/week4/dfs/Number1926.java)                                                                                                                                                       
+* [1926](https://www.acmicpc.net/problem/1926) [그림](https://github.com/Hell-O-Algorithm/Algorithm-Wiki/blob/main/Baekjoon/Yujin/src/study/week4/dfs/Number1926.java) 
+* [1992](https://www.acmicpc.net/problem/1992) [쿼드트리](https://github.com/Hell-O-Algorithm/Algorithm-Wiki/blob/main/Baekjoon/Ryeongee/BOJ1992.java)                                                                                                                                                         
 * [2023](https://www.acmicpc.net/problem/2023) [신기한 소수]                                                                                                                               
 * [2178](https://www.acmicpc.net/problem/2178) [미로 탐색]
 * [2217](https://www.acmicpc.net/problem/2217) [로프](https://github.com/Hell-O-Algorithm/Algorithm-Wiki/blob/main/Baekjoon/Ryeongee/BOJ2217.java)
@@ -19,7 +20,8 @@
 * [2417](https://www.acmicpc.net/problem/2417) [정수 제곱근](https://github.com/Hell-O-Algorithm/Algorithm-Wiki/blob/main/Baekjoon/Yujin/src/study/week2/binarysearch/Number2417.java)
 * [2470](https://www.acmicpc.net/problem/2470) [두 용액]
 * [2512](https://www.acmicpc.net/problem/2512) [예산]
-* [2606](https://www.acmicpc.net/problem/2606) [바이러스](https://github.com/Hell-O-Algorithm/Algorithm-Wiki/blob/main/Baekjoon/Ryeongee/BOJ2606.java)                                                                                                                                      
+* [2606](https://www.acmicpc.net/problem/2606) [바이러스](https://github.com/Hell-O-Algorithm/Algorithm-Wiki/blob/main/Baekjoon/Ryeongee/BOJ2606.java)
+* [2630](https://www.acmicpc.net/problem/2630) [색종이 만들기](https://github.com/Hell-O-Algorithm/Algorithm-Wiki/blob/main/Baekjoon/Ryeongee/BOJ2630.java)                                                                                                                                           
 * [2644](https://www.acmicpc.net/problem/2644) [촌수계산]
 * [2667](https://www.acmicpc.net/problem/2667) [단지번호붙이기](https://github.com/Hell-O-Algorithm/Algorithm-Wiki/blob/main/Baekjoon/Ryeongee/BOJ2667.java)     
 * [2872](https://www.acmicpc.net/problem/2872) [우리집엔 도서관이 있어]                                                                                                           
